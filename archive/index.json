@@ -1,1 +1,44 @@
-{"days": []}
+{
+  "days": [
+    {
+      "date": "2026-12-29",
+      "city": "רמת גן, ישראל",
+      "weather": "13°-15°, טפטוף ורוח, גשם חזק בלילה",
+      "looks": [
+        {
+          "image": "archive/2026-12-29/look-1.jpg",
+          "title": "קלאסי ליום גשום",
+          "note": "מעיל שחור מעל טישירט לבן וג'ינס, עם מגפי צ'לסי שסוגרים את הקרסול בטפטוף.",
+          "items": [
+            "black-overcoat",
+            "white-tshirt",
+            "blue-jeans",
+            "cognac-chelsea-boots"
+          ]
+        },
+        {
+          "image": "archive/2026-12-29/look-2.jpg",
+          "title": "שזיף ושחור לערב",
+          "note": "המעיל הסגול הוא נקודת הצבע, והשחור מתחתיו עם אוקספורד מבריקות שומר על קו אלגנטי.",
+          "items": [
+            "plum-coat",
+            "black-tshirt",
+            "blue-jeans",
+            "black-oxford-shoes"
+          ]
+        },
+        {
+          "image": "archive/2026-12-29/look-3.jpg",
+          "title": "פסים מתחת למעיל",
+          "note": "חולצת הפסים בשרוול ארוך מחממת ומאירה את המעיל השחור, עם צ'ינו בהיר וסניקרס לקלילות.",
+          "items": [
+            "black-overcoat",
+            "red-ivory-striped-shirt",
+            "sand-chinos",
+            "cream-green-sneakers"
+          ]
+        }
+      ]
+    }
+  ]
+}
