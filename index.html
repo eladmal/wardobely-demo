@@ -7,12 +7,12 @@
 <meta name="description" content="שלושה לוקים חדשים בכל בוקר, מהארון שלי ולפי מזג האוויר.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#daily">WARDROBELY</a>
+  <a class="brand" href="#daily"><span class="mark" aria-hidden="true">W</span>WARDROBELY</a>
   <nav class="tabs" role="tablist" aria-label="תפריט ראשי">
     <a role="tab" href="#daily" data-tab="daily">הלוק היומי</a>
     <a role="tab" href="#archive" data-tab="archive">ארכיון לוקים</a>
@@ -25,7 +25,7 @@
     <div class="hero">
       <p class="kicker" id="daily-kicker">הלוק היומי</p>
       <h1>מה ללבוש היום?</h1>
-      <p class="sub" id="daily-sub"></p>
+      <div class="meta" id="daily-sub"></div>
     </div>
     <div id="daily-looks"></div>
   </section>
@@ -39,7 +39,7 @@
         <input type="date" id="date-input">
       </div>
       <div class="chips" id="date-chips"></div>
-      <p class="sub" id="archive-sub"></p>
+      <div class="meta" id="archive-sub"></div>
     </div>
     <div id="archive-looks"></div>
   </section>

@@ -54,7 +54,7 @@
       if (look.title) body.appendChild(el("h2", null, look.title));
       if (look.note) body.appendChild(el("p", null, look.note));
       if (look.items && look.items.length) {
-        var ul = el("ul");
+        var ul = el("ul", "tags");
         look.items.forEach(function (id) { ul.appendChild(el("li", null, names[id] || id)); });
         body.appendChild(ul);
       }
@@ -79,11 +79,15 @@
     return true;
   }
 
-  function daySummary(day) {
-    var parts = [fmtDate(day.date)];
-    if (day.city) parts.push(day.city);
-    if (day.weather) parts.push(day.weather.replace(/\d+°?\s*-\s*\d+°?/g, function (m) { return "\u2066" + m + "\u2069"; }));
-    return parts.join(" · ");
+  function fixRange(t) {
+    return t.replace(/\d+°?\s*-\s*\d+°?/g, function (m) { return "\u2066" + m + "\u2069"; });
+  }
+  function setMeta(target, day) {
+    target.textContent = "";
+    if (!day) return;
+    target.appendChild(el("span", "pill dark", fmtDate(day.date)));
+    if (day.city) target.appendChild(el("span", "pill", day.city));
+    if (day.weather) target.appendChild(el("span", "pill", fixRange(day.weather)));
   }
 
   function renderDaily() {
@@ -93,7 +97,7 @@
       $("daily-looks").appendChild(emptyBox("הלוקים הראשונים בדרך", "בכל בוקר ב־07:00 יופיעו כאן שלושה לוקים מהארון, לפי מזג האוויר."));
       return;
     }
-    $("daily-sub").textContent = daySummary(day);
+    setMeta($("daily-sub"), day);
   }
 
   function showArchive(date) {
@@ -112,7 +116,7 @@
       );
       return;
     }
-    $("archive-sub").textContent = daySummary(day);
+    setMeta($("archive-sub"), day);
   }
 
   function renderArchive() {
@@ -160,6 +164,11 @@
           var body = el("div", "body");
           body.appendChild(el("h3", null, it.name));
           body.appendChild(el("p", null, it.description));
+          if (it.colors && it.colors.length) {
+            var tags = el("ul", "tags");
+            it.colors.forEach(function (c) { tags.appendChild(el("li", null, c)); });
+            body.appendChild(tags);
+          }
           card.appendChild(body);
           grid.appendChild(card);
         });
