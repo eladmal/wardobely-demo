@@ -1,0 +1,51 @@
+name: Send daily looks to Telegram
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - archive/index.json
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-looks
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send album
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          set -euo pipefail
+          if [ -z "${TELEGRAM_BOT_TOKEN}" ] || [ -z "${TELEGRAM_CHAT_ID}" ]; then
+            echo "::error::Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID repository secret"; exit 1
+          fi
+          mapfile -t IMAGES < <(jq -r '(.days | sort_by(.date) | last | .looks // [])[] | .image' archive/index.json)
+          COUNT=${#IMAGES[@]}
+          if [ "$COUNT" -eq 0 ]; then echo "No looks published, nothing to send"; exit 0; fi
+          CAPTION=$'בוקר טוב ☀️\n'"${SITE_URL}"
+          API="https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}"
+          if [ "$COUNT" -eq 1 ]; then
+            RESP=$(curl -sS "${API}/sendPhoto" --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
+              --form-string "caption=${CAPTION}" -F "photo=@${IMAGES[0]}")
+          else
+            MEDIA=$(jq -cn --arg caption "$CAPTION" --argjson n "$COUNT" \
+              '[range(0;$n) | {type:"photo", media:("attach://p"+(.|tostring))} + (if .==0 then {caption:$caption} else {} end)]')
+            ARGS=()
+            for i in "${!IMAGES[@]}"; do ARGS+=(-F "p${i}=@${IMAGES[$i]}"); done
+            RESP=$(curl -sS "${API}/sendMediaGroup" --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
+              --form-string "media=${MEDIA}" "${ARGS[@]}")
+          fi
+          if [ "$(echo "$RESP" | jq -r '.ok')" != "true" ]; then
+            echo "::error::Telegram refused the message: $(echo "$RESP" | jq -r '.description // "unknown error"')"; exit 1
+          fi
+          echo "Sent ${COUNT} look(s) to Telegram"

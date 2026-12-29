@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WARDROBELY | מה ללבוש היום?</title>
+<meta name="description" content="שלושה לוקים חדשים בכל בוקר, מהארון שלי ולפי מזג האוויר.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#daily">WARDROBELY</a>
+  <nav class="tabs" role="tablist" aria-label="תפריט ראשי">
+    <a role="tab" href="#daily" data-tab="daily">הלוק היומי</a>
+    <a role="tab" href="#archive" data-tab="archive">ארכיון לוקים</a>
+    <a role="tab" href="#items" data-tab="items">הפריטים שלי</a>
+  </nav>
+</header>
+
+<main>
+  <section id="daily" class="view" role="tabpanel">
+    <div class="hero">
+      <p class="kicker" id="daily-kicker">הלוק היומי</p>
+      <h1>מה ללבוש היום?</h1>
+      <p class="sub" id="daily-sub"></p>
+    </div>
+    <div id="daily-looks"></div>
+  </section>
+
+  <section id="archive" class="view" role="tabpanel" hidden>
+    <div class="hero">
+      <p class="kicker">ארכיון לוקים</p>
+      <h1>לוקים מימים קודמים</h1>
+      <div class="picker">
+        <label for="date-input">בחירת תאריך</label>
+        <input type="date" id="date-input">
+      </div>
+      <div class="chips" id="date-chips"></div>
+      <p class="sub" id="archive-sub"></p>
+    </div>
+    <div id="archive-looks"></div>
+  </section>
+
+  <section id="items" class="view" role="tabpanel" hidden>
+    <div class="hero">
+      <p class="kicker">הפריטים שלי</p>
+      <h1>הארון</h1>
+      <p class="sub" id="items-sub"></p>
+    </div>
+    <div id="items-list"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>WARDROBELY</span>
+  <span>שלושה לוקים בכל בוקר ב־07:00</span>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

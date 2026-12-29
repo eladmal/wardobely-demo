@@ -1,0 +1,163 @@
+{
+  "updated": "2026-12-29",
+  "items": [
+    {
+      "id": "emerald-tshirt",
+      "type": "shirts",
+      "name": "טישירט ירוק אמרלד",
+      "description": "טישירט כותנה בירוק עמוק, צווארון עגול וגזרה רגילה.",
+      "colors": [
+        "ירוק"
+      ],
+      "image": "wardrobe/shirts/emerald-tshirt.jpg",
+      "sha256": "35e9301a97c4fc39d00b4f3f27be3af21afbea09f618d9553984d412f9ebf006",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "mustard-button-down",
+      "type": "shirts",
+      "name": "חולצה מכופתרת חרדל",
+      "description": "חולצת אוקספורד מכופתרת בצבע חרדל, שרוול ארוך וכיס חזה.",
+      "colors": [
+        "חרדל"
+      ],
+      "image": "wardrobe/shirts/mustard-button-down.jpg",
+      "sha256": "61104de90a8beb8a8ea20580d000c3bdcf4de35dfdf3d340cce4a180b7be762b",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "red-ivory-striped-shirt",
+      "type": "shirts",
+      "name": "חולצת פסים אדום ושמנת",
+      "description": "חולצת שרוול ארוך בפסים רחבים של אדום ושמנת, צווארון עגול.",
+      "colors": [
+        "אדום",
+        "שמנת"
+      ],
+      "image": "wardrobe/shirts/red-ivory-striped-shirt.jpg",
+      "sha256": "7b39bf359a8e4c5317588a42959786afba51f3d3c011450abf6b1cbc2b18dc3e",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "black-tshirt",
+      "type": "shirts",
+      "name": "טישירט שחור",
+      "description": "טישירט שחור חלק, צווארון עגול. בסיס שמתאים לכל דבר.",
+      "colors": [
+        "שחור"
+      ],
+      "image": "wardrobe/shirts/black-tshirt.jpg",
+      "sha256": "973fd6e48d4e2821803a00160e5368d81157cab7f1b7270c73de970323ed97c3",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "white-tshirt",
+      "type": "shirts",
+      "name": "טישירט לבן",
+      "description": "טישירט לבן חלק, צווארון עגול. קלאסי ונקי.",
+      "colors": [
+        "לבן"
+      ],
+      "image": "wardrobe/shirts/white-tshirt.jpg",
+      "sha256": "ceefee64c2396605b5f1fd52345dd84b3a25f5747a07b27fa167af9c7d73fdca",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "royal-blue-tshirt",
+      "type": "shirts",
+      "name": "טישירט כחול רויאל",
+      "description": "טישירט בכחול רויאל עז, צווארון עגול.",
+      "colors": [
+        "כחול"
+      ],
+      "image": "wardrobe/shirts/royal-blue-tshirt.jpg",
+      "sha256": "cb2b5f2d278c9c6c38f9e8209ba294bc4279688a52564122e159011ec556c8ca",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "blue-jeans",
+      "type": "pants",
+      "name": "ג'ינס כחול",
+      "description": "ג'ינס כחול בשטיפה בינונית, גזרה ישרה.",
+      "colors": [
+        "כחול"
+      ],
+      "image": "wardrobe/pants/blue-jeans.jpg",
+      "sha256": "d7debcdf6ba709c9a3d6c1c00e3810b0c89f49c086a0f26c8940fc4797bb4fc5",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "sand-chinos",
+      "type": "pants",
+      "name": "מכנסי צ'ינו בצבע חול",
+      "description": "מכנסי צ'ינו בגוון חול בהיר, גזרה ישרה.",
+      "colors": [
+        "חול"
+      ],
+      "image": "wardrobe/pants/sand-chinos.jpg",
+      "sha256": "21303d9b1d272cf08914ae4bfaca35a1afa554c731fd7a9187c49ef656be4d76",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "cream-green-sneakers",
+      "type": "shoes",
+      "name": "סניקרס שמנת וירוק",
+      "description": "סניקרס עור בצבע שמנת עם פס ירוק וסוליית גומי.",
+      "colors": [
+        "שמנת",
+        "ירוק"
+      ],
+      "image": "wardrobe/shoes/cream-green-sneakers.jpg",
+      "sha256": "cd8fef768f036faf92a68cf5cd648770c0751b5f478b2039f375d735d488edbd",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "cognac-chelsea-boots",
+      "type": "shoes",
+      "name": "מגפי צ'לסי קוניאק",
+      "description": "מגפי צ'לסי מזמש בגוון קוניאק חום, גומי צד כהה.",
+      "colors": [
+        "חום"
+      ],
+      "image": "wardrobe/shoes/cognac-chelsea-boots.jpg",
+      "sha256": "f9c0dc384f14971c3f018f23fa16dfaafbc77662b1db8448c2eb95abd95c5241",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "black-oxford-shoes",
+      "type": "shoes",
+      "name": "נעלי אוקספורד שחורות",
+      "description": "נעלי אוקספורד מעור שחור מבריק עם שרוכים. אלגנטיות.",
+      "colors": [
+        "שחור"
+      ],
+      "image": "wardrobe/shoes/black-oxford-shoes.jpg",
+      "sha256": "04dc758b57fb91b8ceb0828a19371181bdb0ace519e292055372ee7f18d837d0",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "plum-coat",
+      "type": "coats",
+      "name": "מעיל צמר סגול שזיף",
+      "description": "מעיל צמר ארוך בגוון שזיף, דש קלאסי ושלושה כפתורים.",
+      "colors": [
+        "סגול"
+      ],
+      "image": "wardrobe/coats/plum-coat.jpg",
+      "sha256": "ad58ff4a98d25a341230ecaa0eea6ab96acd4a5555dede605891f37e2962e717",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "black-overcoat",
+      "type": "coats",
+      "name": "מעיל שחור ארוך",
+      "description": "מעיל אוברקוט שחור מצמר, דש קלאסי. חם ומחויט.",
+      "colors": [
+        "שחור"
+      ],
+      "image": "wardrobe/coats/black-overcoat.jpg",
+      "sha256": "39cf73861ef724bc0c7c2cb9b6a742f4990a2d670e49728f24e918ef8d0b15ff",
+      "added": "2026-12-29"
+    }
+  ]
+}
