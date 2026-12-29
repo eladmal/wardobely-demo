@@ -82,7 +82,7 @@
   function daySummary(day) {
     var parts = [fmtDate(day.date)];
     if (day.city) parts.push(day.city);
-    if (day.weather) parts.push(day.weather);
+    if (day.weather) parts.push(day.weather.replace(/\d+°?\s*-\s*\d+°?/g, function (m) { return "\u2066" + m + "\u2069"; }));
     return parts.join(" · ");
   }
 
