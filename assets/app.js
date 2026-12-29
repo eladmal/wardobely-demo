@@ -79,15 +79,25 @@
     return true;
   }
 
-  function fixRange(t) {
-    return t.replace(/\d+°?\s*-\s*\d+°?/g, function (m) { return "\u2066" + m + "\u2069"; });
+  function weatherPill(text) {
+    var pill = el("span", "pill");
+    var re = /\d+°?\s*-\s*\d+°?/g, last = 0, m;
+    while ((m = re.exec(text))) {
+      pill.appendChild(document.createTextNode(text.slice(last, m.index)));
+      var n = el("bdi", null, m[0]);
+      n.dir = "ltr";
+      pill.appendChild(n);
+      last = m.index + m[0].length;
+    }
+    pill.appendChild(document.createTextNode(text.slice(last)));
+    return pill;
   }
   function setMeta(target, day) {
     target.textContent = "";
     if (!day) return;
     target.appendChild(el("span", "pill dark", fmtDate(day.date)));
     if (day.city) target.appendChild(el("span", "pill", day.city));
-    if (day.weather) target.appendChild(el("span", "pill", fixRange(day.weather)));
+    if (day.weather) target.appendChild(weatherPill(day.weather));
   }
 
   function renderDaily() {
